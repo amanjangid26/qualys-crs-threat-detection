@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: container-escape-sensitive-host-path-access
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "cat /host/etc/shadow; sleep infinity"]

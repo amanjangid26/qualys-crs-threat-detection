@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: minio-spawns-suspicious-process
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "cp /bin/bash minio; ./minio -c 'bash -c id'; sleep infinity"]

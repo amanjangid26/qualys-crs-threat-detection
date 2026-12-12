@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: process-hidden-using-mount-hidepid
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'mount -o remount,hidepid=2 /proc']

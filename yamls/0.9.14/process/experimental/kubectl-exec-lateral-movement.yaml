@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: kubectl-exec-lateral-movement
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "kubectl exec -it target-pod -- /bin/sh -c id; sleep infinity"]

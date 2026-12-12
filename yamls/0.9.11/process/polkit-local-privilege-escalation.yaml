@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: polkit-local-privilege-escalation
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'cp /bin/bash pkexec; ./pkexec; sleep infinity']

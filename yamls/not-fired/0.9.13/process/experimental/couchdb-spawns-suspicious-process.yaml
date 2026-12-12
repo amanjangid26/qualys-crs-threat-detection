@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: couchdb-spawns-suspicious-process
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "cp /bin/bash beam.smp; ./beam.smp -c 'bash -c id'; sleep infinity"]

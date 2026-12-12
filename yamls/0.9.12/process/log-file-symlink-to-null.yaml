@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: log-file-symlink-to-null
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ["sh"]
     args: ["-c", "cp /bin/bash testbash; ./testbash -c \"ln -sf /dev/null /var/log/syslog\"; sleep infinity"]

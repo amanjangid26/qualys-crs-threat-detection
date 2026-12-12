@@ -6,6 +6,6 @@ spec:
   restartPolicy: Never
   containers:
   - name: file-made-executable-via-chmod-inside-a-container
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     command: ['sh']
     args: ['-c', 'chmod 4755 memfd-exec; chmod +x memfd-exec; sleep infinity']

@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: dns-lookup-for-often-security-tool-domain-detected
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'nslookup nmap.org; sleep infinity']

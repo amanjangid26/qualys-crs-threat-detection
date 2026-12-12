@@ -147,7 +147,7 @@ flowchart LR
 | Permission to create, exec into and delete pods | `kubectl auth can-i create pods` |
 | Python **3.10 or newer** | `python3 --version` |
 | The PyYAML package | `pip install pyyaml` |
-| The cluster can pull `angelrita/base-ubuntu:latest` from Docker Hub | see [Troubleshooting](#-troubleshooting) if not |
+| The cluster can pull `angelrita/base-ubuntu:1.0.0` from Docker Hub | see [Troubleshooting](#-troubleshooting) if not |
 
 ---
 
@@ -257,7 +257,7 @@ python3 run_rules.py [options]
 | Option | Default | What it does |
 |---|---|---|
 | `-n`, `--namespace` | `default` | Namespace to create the test pod in |
-| `--pod-image` | `angelrita/base-ubuntu:latest` | Container image for the test pod |
+| `--pod-image` | `angelrita/base-ubuntu:1.0.0` | Container image for the test pod |
 | `--delay` | `3` | Seconds to wait between tests |
 | `--yamls-root` | `./yamls` | Folder containing the rule manifests |
 | `-rules`, `--rules` | off | Rebuild `command_notebook.txt` and exit |
@@ -485,7 +485,7 @@ kubectl describe pod crs-rule-executor
 If your cluster can't reach Docker Hub, copy the image to your own registry and point the tool at it:
 
 ```bash
-python3 run_rules.py --pod-image <your-registry>/base-ubuntu:latest
+python3 run_rules.py --pod-image <your-registry>/base-ubuntu:1.0.0
 ```
 </details>
 

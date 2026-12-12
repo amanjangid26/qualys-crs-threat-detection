@@ -8,7 +8,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: curl-using-socks-proxy
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'curl -x socks4://proxy.example.com http://www.example.com/']

@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: diamorphine-process-hiding
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'sed -i s/evil_script.py/pnscan/g /var/tmp/.11/..lph/processhider.c; sleep infinity']

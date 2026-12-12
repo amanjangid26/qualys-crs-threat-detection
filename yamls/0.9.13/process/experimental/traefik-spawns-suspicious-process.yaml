@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: traefik-spawns-suspicious-process
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "cp /bin/bash traefik; ./traefik -c 'bash -c id'; sleep infinity"]

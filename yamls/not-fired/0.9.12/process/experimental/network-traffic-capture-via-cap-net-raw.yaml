@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: network-traffic-capture-via-cap-net-raw
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', "cp /bin/bash /tmp/testbash; setcap cap_net_raw+ep /tmp/testbash; sudo -u test /tmp/testbash; sleep infinity"]

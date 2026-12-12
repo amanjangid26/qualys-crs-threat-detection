@@ -6,6 +6,6 @@ spec:
   restartPolicy: Never
   containers:
     - name: k8s-printenv-execution
-      image: angelrita/base-ubuntu:latest
+      image: angelrita/base-ubuntu:1.0.0
       command: ['sh']
       args: ['-c', 'python3 -c "import subprocess; subprocess.call(\"printenv\")"; sleep infinity']

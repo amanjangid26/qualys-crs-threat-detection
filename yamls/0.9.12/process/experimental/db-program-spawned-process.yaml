@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: db-program-spawned-process
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'cp /bin/bash mysqld; ./mysqld -c whoami; sleep infinity']

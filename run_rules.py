@@ -24,7 +24,7 @@ import yaml as pyyaml
 # ── defaults ────────────────────────────────────────────────────────────────
 YAMLS_ROOT      = os.path.join(os.path.dirname(os.path.abspath(__file__)), "yamls")
 POD_NAME        = "crs-rule-executor"
-DEFAULT_IMAGE   = "angelrita/base-ubuntu:latest"
+DEFAULT_IMAGE   = "angelrita/base-ubuntu:1.0.0"
 DEFAULT_NS      = "default"
 DEFAULT_DELAY   = 3          # seconds between commands
 RULE_TYPES      = ["process", "fim", "network"]

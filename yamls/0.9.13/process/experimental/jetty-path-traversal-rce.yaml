@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: jetty-path-traversal-rce
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "cp /bin/bash java; ./java -c 'bash -c id' jetty; sleep infinity"]

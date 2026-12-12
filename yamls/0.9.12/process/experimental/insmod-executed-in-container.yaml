@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: insmod-executed-in-container
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ['-c', 'modprobe br_netfilter; insmod br_netfilter; sleep infinity']

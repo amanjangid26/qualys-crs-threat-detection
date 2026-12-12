@@ -9,7 +9,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: container-runtime-socket-command-execution
-    image: angelrita/base-ubuntu:latest
+    image: angelrita/base-ubuntu:1.0.0
     #imagePullPolicy: Never
     command: ['sh']
     args: ["-c", "curl --unix-socket /var/run/docker.sock http://localhost/v1.24/containers/json; sleep infinity"]
